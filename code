@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planteriya</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+  <!----Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-dark"id="navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">PLANTERIYA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"aria-expanded="false" >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#product">Product</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          
+         <ul>
+            <button class="btn p-2 my-lg-0 my-2">Sign In</button>
+    </div>
+  </nav>
+
+
+   <!---Home-->
+
+   <section id = "home">
+    <h1 class="text-center">
+        Chikki Chikka
+    </h1>
+    <p>Just Grow What You want at Your Space</p>
+    <div class="input-group m-4">
+        <input type="text" class= "form-control" placeholder="Email Address">
+        <button class="btn signin">Get Started</button>
+    </div>
+   </section>
+
+<!----About-->
+
+<section id="about">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-12 my-7">
+                <img src="logo.png"class="img-container" >
+            </div>
+            <div class="col-lg-6 col-md-6 col-12 p-lg-5 p-2 my-5">
+                <h1>ABOUT US</h1>
+                <P>
+                    At Planteriya, we are passionate about bringing nature into your home with our genuine, high-quality plants. Whether you're a seasoned gardener or just starting your green journey, we provide a carefully curated selection of healthy, thriving plants to suit every space. Our commitment goes beyond just selling plants—we offer expert advice, care tips, and ongoing support to help you nurture your greenery with confidence. With Planteriya, you’re not just buying a plant; you’re investing in a greener, healthier lifestyle.
+                    We take pride in sourcing only the best plants, ensuring they are well-nurtured and ready to flourish in your home. Our team is always here to assist you with personalized recommendations, troubleshooting plant issues, and providing guidance on watering, sunlight, and nutrition. We also offer eco-friendly planters and accessories to complement your green space. With Planteriya, you get not just a product but a complete plant care experience, making gardening easy, enjoyable, and rewarding.
+                </P>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="product">
+    <div class="container m-5">
+        <h1 class="text-center my-5">
+            OUR PRODUCTS
+        </h1>
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="img2.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Succulent plant</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im1.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Agave titanota</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im3.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Perennial</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im5.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Chamaedorea elegans</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im6.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Aloe vera</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im2.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Bonsai tree</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im7.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Perrich</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im9.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Spathiphyllum wallisii</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im8.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Bonsai Money tree</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im14.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Calathea orbifolia</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im11.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Dracaena</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12">
+                <div class="card">
+                    <img src="im12.png" class="card-img-top" >
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Purple Geo</h5>
+                      <a href="#" class="btn signin">Add to Card</a>
+                    </div>
+                  </div>
+            </div>
+        </div>
+        
+
+    </div>
+
+</section>
+
+
+<section id="contact">
+
+    <div class="container box">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-12">
+                <img src="cont.png" class="img-fluid">
+            </div>
+            <div class="col-lg-6 col-md-6 col-12">
+                <h1>
+                    CONTACT US
+                </h1>
+                <form>
+                    <input type="text"class="form-control"
+                    placeholder="Enter Your Name">
+                    <input type="text"class="form-control"
+                    placeholder="Enter Your Email">
+                    <textarea class="form-control" placeholder="Enter Your comments"></textarea>
+                    <button class="btn signin">Send Message</button>
+                </form>
+            </div>        
+        </div>
+    </div>
+</section>
+
+<footer>Copy rights @Chiefpk 2025</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" ></script>
+  </body>
+</html>
+</head>
+<body>
+    
+</body>
+</html>
